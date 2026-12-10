@@ -1,0 +1,57 @@
+
+ALGONOVA DATASET ANALYSIS REPORT
+
+Total Records: 2000
+Total Columns: 21
+Main Categories: 8
+Subcategories: 48
+Technical Scenarios: 96
+
+Duplicate Ticket IDs:
+0
+
+Repeated Descriptions:
+0
+
+Category Distribution:
+category
+Hardware Issues             250
+Application Issues          250
+Database & Storage          250
+Access & Authentication     250
+Security Incidents          250
+Network & Connectivity      250
+Email & Collaboration       250
+Software & Configuration    250
+
+Priority Distribution:
+priority
+P3    800
+P4    600
+P2    400
+P1    200
+
+Tickets with Error Codes:
+261
+
+Average Description Length:
+122.45 characters
+
+Average Historical Resolution Time:
+97.72 minutes
+
+Resolution Time Statistics:
+count    2000.000000
+mean       97.725000
+std        47.621027
+min        15.000000
+25%        55.000000
+50%        98.000000
+75%       138.000000
+max       180.000000
+
+Data Source: Synthetic
+
+Note:
+Historical resolution times are simulated.
+They do not represent measured AI-assisted MTTR.
