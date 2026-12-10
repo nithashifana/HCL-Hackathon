@@ -1,0 +1,6 @@
+pandas
+numpy
+sentence-transformers
+chromadb>=1.0,<2
+rank-bm25
+pytest
